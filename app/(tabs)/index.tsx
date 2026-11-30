@@ -15,12 +15,12 @@ import { useTheme } from '@/theme/useTheme';
 import { DAYS_OF_WEEK } from '@/types/bell';
 
 const QUICK_BELLS = [
-  { id: 1, title: 'Masuk Kelas', icon: 'enter-outline' },
-  { id: 2, title: 'Pergantian Pelajaran', icon: 'swap-horizontal-outline' },
-  { id: 4, title: 'Istirahat', icon: 'cafe-outline' },
-  { id: 5, title: 'Masuk Setelah Istirahat', icon: 'notifications-outline' },
-  { id: 8, title: 'Sholat Dzuhur', icon: 'moon-outline' },
-  { id: 10, title: 'Pulang', icon: 'home-outline' },
+  { id: 3, title: 'Masuk Kelas', icon: 'enter-outline' },
+  { id: 6, title: 'Pergantian Pelajaran', icon: 'swap-horizontal-outline' },
+  { id: 7, title: 'Istirahat', icon: 'cafe-outline' },
+  { id: 9, title: 'Masuk Setelah Istirahat', icon: 'notifications-outline' },
+  { id: 32, title: 'Sholat Dzuhur', icon: 'moon-outline' },
+  { id: 14, title: 'Pulang', icon: 'home-outline' },
 ] as const;
 
 export default function DashboardScreen() {

@@ -27,45 +27,45 @@ function makeWeekdaySlots(entries: Array<[string, number, string]>): ScheduleSlo
 }
 
 const normalWeekday = makeWeekdaySlots([
-  ['07:00', 1, 'Masuk Sekolah'],
-  ['07:45', 2, 'Jam Pelajaran 2'],
-  ['08:30', 3, 'Jam Pelajaran 3'],
-  ['09:15', 4, 'Istirahat 1'],
-  ['09:30', 5, 'Masuk Setelah Istirahat'],
-  ['10:15', 6, 'Jam Pelajaran 5'],
-  ['11:00', 7, 'Jam Pelajaran 6'],
-  ['11:45', 8, 'Istirahat 2 / Dzuhur'],
-  ['12:30', 9, 'Masuk Siang'],
-  ['13:15', 10, 'Pulang Sekolah'],
+  ['07:00', 3, 'Masuk Kelas'],
+  ['07:45', 19, 'Jam Pelajaran Ke-2'],
+  ['08:30', 20, 'Jam Pelajaran Ke-3'],
+  ['09:15', 7, 'Istirahat 1'],
+  ['09:30', 9, 'Masuk Setelah Istirahat'],
+  ['10:15', 22, 'Jam Pelajaran Ke-5'],
+  ['11:00', 23, 'Jam Pelajaran Ke-6'],
+  ['11:45', 32, 'Bel Sholat Dzuhur'],
+  ['12:30', 12, 'Masuk Setelah Istirahat 2'],
+  ['13:15', 14, 'Jam Pulang Senin - Jum\'at'],
 ]);
 
 const fridayNormal = makeWeekdaySlots([
-  ['07:00', 1, 'Masuk / Senam Pagi'],
-  ['07:45', 2, 'Jam Pelajaran 2'],
-  ['08:30', 3, 'Jam Pelajaran 3'],
-  ['09:15', 4, 'Istirahat'],
-  ['09:30', 5, 'Masuk Setelah Istirahat'],
-  ['10:15', 6, 'Jam Pelajaran 5'],
-  ['11:00', 10, 'Pulang (Persiapan Jum\'at)'],
+  ['07:00', 3, 'Masuk Kelas'],
+  ['07:45', 19, 'Jam Pelajaran Ke-2'],
+  ['08:30', 20, 'Jam Pelajaran Ke-3'],
+  ['09:15', 7, 'Istirahat'],
+  ['09:30', 9, 'Masuk Setelah Istirahat'],
+  ['10:15', 22, 'Jam Pelajaran Ke-5'],
+  ['11:00', 14, 'Jam Pulang Senin - Jum\'at'],
 ]);
 
 const examWeekday = makeWeekdaySlots([
-  ['07:30', 1, 'Masuk Ruang Ujian'],
-  ['07:35', 2, 'Mulai Ujian Sesi 1'],
-  ['09:05', 4, 'Selesai Sesi 1 / Istirahat'],
-  ['09:30', 5, 'Masuk Ruang Sesi 2'],
-  ['11:00', 10, 'Selesai Ujian'],
+  ['07:30', 43, 'Masuk Ruang Ujian'],
+  ['07:35', 45, 'Ujian Di Mulai'],
+  ['09:05', 49, 'Ujian Selesai (Sesi 1)'],
+  ['09:30', 43, 'Masuk Ruang Ujian (Sesi 2)'],
+  ['11:00', 49, 'Ujian Selesai'],
 ]);
 
 const ramadhanWeekday = makeWeekdaySlots([
-  ['07:30', 1, 'Masuk Sekolah (Ramadhan)'],
-  ['08:05', 2, 'Jam Pelajaran 2'],
-  ['08:40', 3, 'Jam Pelajaran 3'],
-  ['09:15', 4, 'Istirahat'],
-  ['09:30', 5, 'Masuk Setelah Istirahat'],
-  ['10:05', 6, 'Jam Pelajaran 5'],
-  ['10:40', 7, 'Jam Pelajaran 6'],
-  ['11:15', 10, 'Pulang Lebih Awal'],
+  ['07:30', 3, 'Masuk Kelas (Ramadhan)'],
+  ['08:05', 19, 'Jam Pelajaran Ke-2'],
+  ['08:40', 20, 'Jam Pelajaran Ke-3'],
+  ['09:15', 7, 'Istirahat'],
+  ['09:30', 9, 'Masuk Setelah Istirahat'],
+  ['10:05', 22, 'Jam Pelajaran Ke-5'],
+  ['10:40', 23, 'Jam Pelajaran Ke-6'],
+  ['11:15', 14, 'Jam Pulang Lebih Awal'],
 ]);
 
 function fillWeek(

@@ -84,26 +84,35 @@ export default function PlaylistsByCategoryScreen() {
               { borderColor: colors.border, color: colors.text },
             ]}
           />
-          <Pressable
-            disabled={busy}
-            onPress={() => handlePlay(Number.parseInt(customId, 10) || 1)}
-            style={[styles.playBtn, { backgroundColor: colors.primary }]}
-          >
-            <Ionicons name="play" size={16} color="#FFFFFF" />
-            <Text style={{ color: '#FFFFFF', fontWeight: '700' }}>
-              Putar
-            </Text>
-          </Pressable>
-          <Pressable
-            disabled={busy}
-            onPress={handleStop}
-            style={[styles.playBtn, { backgroundColor: colors.danger }]}
-          >
-            <Ionicons name="stop" size={16} color="#FFFFFF" />
-            <Text style={{ color: '#FFFFFF', fontWeight: '700' }}>
-              Stop
-            </Text>
-          </Pressable>
+          {(() => {
+            const targetId = Number.parseInt(customId, 10) || 1;
+            const isManualPlaying = playingId === targetId;
+            return (
+              <Pressable
+                disabled={busy}
+                onPress={() =>
+                  isManualPlaying ? handleStop() : handlePlay(targetId)
+                }
+                style={[
+                  styles.playBtn,
+                  {
+                    backgroundColor: isManualPlaying
+                      ? colors.danger
+                      : colors.primary,
+                  },
+                ]}
+              >
+                <Ionicons
+                  name={isManualPlaying ? 'stop' : 'play'}
+                  size={16}
+                  color="#FFFFFF"
+                />
+                <Text style={{ color: '#FFFFFF', fontWeight: '700' }}>
+                  {isManualPlaying ? 'Stop' : 'Putar'}
+                </Text>
+              </Pressable>
+            );
+          })()}
         </View>
       </View>
 
